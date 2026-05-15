@@ -1,0 +1,15 @@
+=== RBAC FILE ACCESS DEMO ===
+[2026-05-15 15:19:04] FILE OPERATION: admin performed READ on report.txt
+[ADMIN] Access granted: read report.txt -> Confidential AOS report
+[2026-05-15 15:19:04] FILE OPERATION: student performed WRITE on notes.txt
+[USER] Access granted: write notes.txt
+[2026-05-15 15:19:04] FILE OPERATION: guest performed READ on notes.txt
+[GUEST] Access granted: read notes.txt -> Updated notes by student
+[2026-05-15 15:19:04] ACCESS DENIED: guest attempted WRITE report.txt
+[GUEST] Access denied: write operation not permitted
+[2026-05-15 15:19:04] ACCESS DENIED: guest attempted DELETE report.txt
+[2026-05-15 15:19:04] SUSPICIOUS ACTIVITY: WARNING: Unauthorized delete attempt detected for user guest
+[GUEST] Access denied: delete operation not permitted
+[2026-05-15 15:19:04] FILE OPERATION: admin performed DELETE on report.txt
+[ADMIN] Access granted: delete report.txt
+Remaining files: ['notes.txt']

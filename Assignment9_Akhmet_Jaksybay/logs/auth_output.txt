@@ -1,0 +1,49 @@
+=== USER REGISTRATION ===
+User successfully registered: admin (Admin)
+User successfully registered: student (User)
+User successfully registered: guest (Guest)
+
+=== SUCCESSFUL LOGIN ===
+Access granted.
+[2026-05-15 15:19:03] LOGIN SUCCESS: admin
+
+=== FAILED LOGIN AND ACCOUNT LOCK ===
+Access denied: incorrect password.
+[2026-05-15 15:19:03] LOGIN FAILED: guest
+Access denied: incorrect password.
+[2026-05-15 15:19:03] LOGIN FAILED: guest
+Access denied: incorrect password.
+Account temporarily locked.
+[2026-05-15 15:19:03] LOGIN FAILED: guest
+[2026-05-15 15:19:03] SUSPICIOUS ACTIVITY: WARNING: Multiple failed login attempts detected for user guest
+Account temporarily locked.
+[2026-05-15 15:19:03] LOGIN FAILED: guest
+[2026-05-15 15:19:03] SUSPICIOUS ACTIVITY: WARNING: Multiple failed login attempts detected for user guest
+
+=== DATABASE CONTENT CHECK ===
+{
+    "admin": {
+        "password_hash": "8689b2942ad5433a96255c281624cf0a37a06ff40e241cddbbbc311db279e69d",
+        "salt": "1c98e7ff5510415ed3b8858672dab183",
+        "role": "Admin",
+        "failed_attempts": 0,
+        "locked": false,
+        "created_at": "2026-05-15T15:19:03"
+    },
+    "student": {
+        "password_hash": "9c01793d002270619d4d72b5677fd1ed801741c54779a907621e016169a2cd7a",
+        "salt": "b06da1f9af6ad940b1262f2e64ed886e",
+        "role": "User",
+        "failed_attempts": 0,
+        "locked": false,
+        "created_at": "2026-05-15T15:19:03"
+    },
+    "guest": {
+        "password_hash": "69494fc57cf32c44922f23204f194b80823558f4b57f94dfb54eb316a53c924e",
+        "salt": "d72f12386113122df83b73b814954153",
+        "role": "Guest",
+        "failed_attempts": 3,
+        "locked": true,
+        "created_at": "2026-05-15T15:19:03"
+    }
+}

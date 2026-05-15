@@ -1,0 +1,22 @@
+[2026-05-15 20:31:02] LOGIN SUCCESS: admin
+[2026-05-15 20:31:02] LOGIN FAILED: guest
+[2026-05-15 20:31:02] LOGIN FAILED: guest
+[2026-05-15 20:31:02] LOGIN FAILED: guest
+[2026-05-15 20:31:02] SUSPICIOUS ACTIVITY: WARNING: Multiple failed login attempts detected for user guest
+[2026-05-15 20:31:02] LOGIN FAILED: guest
+[2026-05-15 20:31:02] SUSPICIOUS ACTIVITY: WARNING: Multiple failed login attempts detected for user guest
+[2026-05-15 20:31:02] FILE OPERATION: admin performed READ on report.txt
+[2026-05-15 20:31:02] FILE OPERATION: student performed WRITE on notes.txt
+[2026-05-15 20:31:02] FILE OPERATION: guest performed READ on notes.txt
+[2026-05-15 20:31:02] ACCESS DENIED: guest attempted WRITE report.txt
+[2026-05-15 20:31:02] ACCESS DENIED: guest attempted DELETE report.txt
+[2026-05-15 20:31:02] SUSPICIOUS ACTIVITY: WARNING: Unauthorized delete attempt detected for user guest
+[2026-05-15 20:31:02] FILE OPERATION: admin performed DELETE on report.txt
+[2026-05-15 20:31:02] LOGIN SUCCESS: admin
+[2026-05-15 20:31:02] LOGIN FAILED: guest
+[2026-05-15 20:31:02] LOGIN FAILED: guest
+[2026-05-15 20:31:02] LOGIN FAILED: guest
+[2026-05-15 20:31:02] SUSPICIOUS ACTIVITY: WARNING: Multiple failed login attempts detected for user guest
+[2026-05-15 20:31:02] ACCESS DENIED: guest attempted DELETE report.txt
+[2026-05-15 20:31:02] SUSPICIOUS ACTIVITY: WARNING: Unauthorized delete attempt detected for user guest
+[2026-05-15 20:31:02] FILE OPERATION: admin performed READ on report.txt

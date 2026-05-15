@@ -1,0 +1,16 @@
+[2026-05-15 15:19:05] LOGIN SUCCESS: admin
+[2026-05-15 15:19:05] LOGIN FAILED: guest
+[2026-05-15 15:19:05] LOGIN FAILED: guest
+[2026-05-15 15:19:05] LOGIN FAILED: guest
+[2026-05-15 15:19:05] SUSPICIOUS ACTIVITY: WARNING: Multiple failed login attempts detected for user guest
+[2026-05-15 15:19:05] ACCESS DENIED: guest attempted DELETE report.txt
+[2026-05-15 15:19:05] SUSPICIOUS ACTIVITY: WARNING: Unauthorized delete attempt detected for user guest
+[2026-05-15 15:19:05] FILE OPERATION: admin performed READ on report.txt
+
+Log analysis:
+total_events: 22
+login_success: 2
+login_failed: 7
+access_denied: 3
+suspicious_activities: 5
+alerts: ['WARNING: Multiple failed login attempts detected for user guest', 'WARNING: Unauthorized delete attempt detected for user guest']
